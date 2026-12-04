@@ -6,8 +6,7 @@ struct Day02: AdventDay {
 
   // Splits input data into its component parts and convert from string.
   var entities: [String] {
-    data.split(omittingEmptySubsequences: true, whereSeparator: \.isNewline).map
-    { String($0) }
+    data.split(omittingEmptySubsequences: true, whereSeparator: \.isNewline).map { String($0) }
   }
 
   /*

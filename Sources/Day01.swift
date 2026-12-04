@@ -9,7 +9,6 @@ struct Day01: AdventDay {
     data.split(omittingEmptySubsequences: true, whereSeparator: \.isNewline).map { String($0) }
   }
 
-
   /*
    --- Day 1: Dusty Shed ---
 

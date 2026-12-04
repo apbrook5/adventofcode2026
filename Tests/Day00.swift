@@ -7,7 +7,7 @@ import Testing
 struct Day00Tests {
   // Smoke test data provided in the challenge question
   let testData = """
-    
+
     """
 
   @Test func testPart1() async throws {

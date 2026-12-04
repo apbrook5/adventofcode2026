@@ -9,7 +9,6 @@ struct Day00: AdventDay {
     data.split(omittingEmptySubsequences: true, whereSeparator: \.isNewline).map { String($0) }
   }
 
-
   // Replace this with your solution for the first part of the day's challenge.
   func part1() -> Any {
     // replace with actual code
@@ -18,7 +17,7 @@ struct Day00: AdventDay {
 
   // Replace this with your solution for the second part of the day's challenge.
   func part2() -> Any {
-      // replace with actual code
+    // replace with actual code
     return 0
   }
 }
