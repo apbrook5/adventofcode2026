@@ -289,7 +289,8 @@ struct Day03: AdventDay {
         let x = tree.x
         let y = tree.y
         let maxSizeX = self.mapSize - x - 1
-        let maxSizeY = self.mapSize - y - 1
+        // maxSizeY can not be greater than x (or lowerLeft would be negative)
+        let maxSizeY = x
         if maxSizeX >= 1, maxSizeY >= 0 {
           for dx in 1...maxSizeX {
             for dy in 0...maxSizeY {
