@@ -134,7 +134,7 @@ struct Day04: AdventDay {
     func fitsSequence(barcode: String, period: Int) -> Bool {
       var slot: [Character?] = Array(repeating: nil, count: period)
       let barCodeArray: [Character] = Array(barcode)
-      for i in 0..<barcode.count {
+      for i in 0..<barCodeArray.count {
         let c = barCodeArray[i]
         if c == "?" {
           continue
