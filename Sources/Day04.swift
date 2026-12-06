@@ -117,7 +117,12 @@ struct Day04: AdventDay {
 
     func minInstructions(for barcode: String) -> Int {
       let length = barcode.count
-      for per in 1...length {
+      let chars = Set(barcode).subtracting("?")
+      let minLength = chars.count
+      if minLength <= 1 {
+        return 1
+      }
+      for per in minLength...length {
         if fitsSequence(barcode: barcode, period: per) {
           return per
         }
@@ -127,9 +132,10 @@ struct Day04: AdventDay {
     }
 
     func fitsSequence(barcode: String, period: Int) -> Bool {
-      var slot: [Character?] = Array(repeating: nil, count: barcode.count)
+      var slot: [Character?] = Array(repeating: nil, count: period)
+      let barCodeArray: [Character] = Array(barcode)
       for i in 0..<barcode.count {
-        let c = barcode[barcode.index(barcode.startIndex, offsetBy: i)]
+        let c = barCodeArray[i]
         if c == "?" {
           continue
         }
